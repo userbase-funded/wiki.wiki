@@ -14,9 +14,12 @@ The level of service has a lot to do with the distributions of the following mea
 
   Only the issues positively acknowledged as valid and relevant to the scope of the agreed software maintenance duties are counted.
 
-## Servide Level Indicators
+## Service Level Indicators
 
-* 90% CI: 0.05 and 0.95 quantiles.
+90% Confidence Interval (CI) is a range consisting of two numbers: 0.05 and 0.95 quantiles of a measurement.
+
+* 90% CI of Time to acknowledgement.
+* 90% CI of Time to resolution.
 
 ## Kinds of valid issues being handled
 
