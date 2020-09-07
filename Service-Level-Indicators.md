@@ -6,11 +6,11 @@ The level of service has a lot to do with the distributions of the following mea
 
 * Time to acknowledge a new issue.
 
-  The time interval between the new issue having been reported, and the maintainer giving [the initial response](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators/_edit#definition-of-initial-response), which also means it has been triaged.
+  The time interval between the new issue having been reported, and the maintainer giving [the initial response](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators#definition-of-initial-response), which also means it has been triaged.
 
 * Time to resolution.
 
-  The time interval (in calendar terms, not "timesheet") between the new issue having been reported, and the maintainer providing [the resolution](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators/_edit#definition-of-resolution).
+  The time interval (in calendar terms, not "timesheet") between the new issue having been reported, and the maintainer providing [the resolution](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators#definition-of-resolution).
 
   Only the issues positively acknowledged as valid and relevant to the scope of the agreed software maintenance duties are counted.
 
