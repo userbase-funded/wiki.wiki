@@ -8,6 +8,12 @@ The level of service has a lot to do with the distributions of the following mea
 
   The time interval between the new issue having been reported, and the maintainer giving [the initial response](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators#definition-of-initial-response), which also means it has been triaged.
 
+  This is not strictly tied to a particular point in SDLC (software development life cycle), but is a necessary part of a protocol of communication between the users and the developers.
+
+* Time to having an integrated fix with limited availability.
+
+  This means the fix has been applied to the mainline repository, with necessary QA passed, and is believed to address the issue in full (SDLC phase of integration is completed). But it is not yet a pending upgrade for all the userbase (SDLC phase of deployment is not completed).
+
 * Time to resolution.
 
   The time interval (in calendar terms, not "timesheet") between the new issue having been reported, and the maintainer providing [the resolution](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators#definition-of-resolution).
