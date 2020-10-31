@@ -13,6 +13,9 @@ Q: Whom do we do it for?
 A: The users. The individuals, the distributions, the enterprises depending on it. Everybody who is interested in the longevity of that specific software or service. To whom the end of it, on the uncertainty of its near future would be a loss.
 
 Q: What value are we bringing?  
-A: We spare the users...  
-* the risk of a software or a service going defunct: think the cost of migration, or in-house maintenance;  
-* the necessity to become an expert in the subject themselves to solve the issues affecting them.
+A:
+
+* We spare the users...
+  * the risk of a software or a service going defunct: think the cost of migration, or in-house maintenance;
+  * the necessity to become an expert in the subject themselves to solve the issues affecting them.
+* We increase the effort capacity, and thus competitiveness, of the FOSS ecosystem by attracting more money and people to work on it.
