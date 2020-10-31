@@ -1,7 +1,7 @@
 ## Mission: sustain FOSS through credible commitments
 
 Q: What do we do?  
-A: Maintain specific free or open source software, or public service, and serve the users to the quality standards explicitly set upfront, as enabled by funding coming from the users.
+A: Maintain specific free or open source software and public services, and serve the users to the quality standards explicitly set upfront, as enabled by funding coming from the users.
 
 Q: How do we do that?  
 A:  
