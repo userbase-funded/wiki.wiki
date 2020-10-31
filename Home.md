@@ -18,4 +18,4 @@ A:
 * We spare the users...
   * the risk of a software or a service going defunct: think the cost of migration, or in-house maintenance;
   * the necessity to become an expert in the subject themselves to solve the issues affecting them.
-* We increase the effort capacity, and thus competitiveness, of the FOSS ecosystem by attracting more money and people to work on it.
+* We increase the competitiveness of the FOSS ecosystem. Because we attract more money and people to work for it, which means the effort capacity of the ecosystem increases.
