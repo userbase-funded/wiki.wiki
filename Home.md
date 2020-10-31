@@ -10,7 +10,7 @@ A:
 * Offer the users to fund that.
 
 Q: Whom do we do it for?  
-A: The users. The individuals, the distributions, the enterprises depending on it. Everybody who is interested in the longevity of that specific software or service. To whom the end of it, on the uncertainty of its near future would be a loss.
+A: The users. The individuals, the organizations, the enterprises depending on it. Everybody who is interested in the longevity of that specific software or service. To whom the end of it, on the uncertainty of its near future would be a loss.
 
 Q: What value are we bringing?  
 A:
