@@ -3,7 +3,7 @@ The Issue is eligible for tracking per defect resolution commitments on the Pack
 * The Issue has been raised on https://bugs.gentoo.org .
 * The Issue affects the Package.
 * The Issue discusses a defect; not an enhancement or a feature request.
-* The Issue discusses a defect which falls under some of the following cases.
+* The Issue is one of the following cases.
   * Newer upstream release exists which is unavailable in the Package.
   * User is unable to use it in a way the Package is intended to be used according to its documentation.
   * The Package does not meet current QA or Security requirements.
