@@ -10,7 +10,7 @@ The issue is eligible for tracking per defect resolution commitments if all of t
     * All stable system profiles.
     * Architectures are constrained to amd64 and arm64.
 * The issue affects stable ebuilds of the package.
-* The issue affects the users of one of the packages (aka "offerings") in this list
+* The issue affects the users of one of the packages in this list
   * app-misc/khard
   * dev-libs/libstrophe
   * dev-python/ruamel-yaml 				
