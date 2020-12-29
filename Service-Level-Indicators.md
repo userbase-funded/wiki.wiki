@@ -8,11 +8,11 @@ The level of service has a lot to do with the distributions of the following mea
 
   The time interval between the new issue having been reported, and the maintainer giving [the initial response](https://github.com/userbase-funded/wiki/wiki/Service-Level-Indicators#definition-of-initial-response), which also means it has been triaged.
 
-  This is not strictly tied to a particular point in SDLC (software development life cycle), but is a necessary part of a protocol of communication between the users and the developers.
+  This is not strictly tied to a particular point in SDLC (software development life cycle), but is deemed an important part of a protocol of communication between the users and the maintainers.
 
 * Time to having an integrated fix with limited availability.
 
-  This means the fix has been applied to the mainline repository, with necessary QA passed, and is believed to address the issue in full (SDLC phase of integration is completed). But it is not yet a pending upgrade for all the userbase (SDLC phase of deployment is not completed).
+  This means the fix has been applied to the mainline repository, with necessary QA passed, and is believed to address the issue in full (SDLC phase of integration is completed). But it is not yet a pending upgrade for all the userbase (SDLC phase of deployment is not completed). Upgrade (or mitigation) is available on opt-in basis using the recommended facilities. For example, a new non-live ebuild with a patch or a new release; but not a patch file to be put into /etc/portage/patches, and not a live ebuild (9999).
 
 * Time to resolution.
 
@@ -22,10 +22,7 @@ The level of service has a lot to do with the distributions of the following mea
 
 ## Service Level Indicators
 
-90% Confidence Interval (CI) is a range consisting of two numbers: 0.05 and 0.95 quantiles of a measurement.
-
-* 90% CI of Time to acknowledgement.
-* 90% CI of Time to resolution.
+TODO The relevant parameters of the distributions.
 
 ## Kinds of valid issues being handled
 
