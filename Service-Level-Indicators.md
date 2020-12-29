@@ -37,14 +37,16 @@ In no particular order:
   * confidentially received security vulnerability reports
   * recognised public security vulnerability trackers
 
-## Definition of initial response
+## Definitions
 
-* Public response posted by the maintainer (except for secret security stuff)
-* A statement on what type this issue has.
+### Moment of initial response
+
+* Public response posted by the maintainer (except for secret security stuff - to be defined)
+* A statement on whether the issue deemed supported
 
   The issue must be classified in accordance with a document defining the services.
 
-* A statement on whether or not the issue is going to be addressed.
+* A statement of intentions: whether or not the issue is going to be addressed, or that it's not decided yet.
 
   The decision on whether it is going to be handled or discarded must be justified in accordance to the same document.
 
